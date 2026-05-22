@@ -53,7 +53,7 @@ git diff crypto/algif_aead.c > \
 ## Verificar que el parche es correcto
 
 ```bash
-make patch      # aplica el parche y recompila
+make path      # aplica el parche y recompila
 make qemu-patched  # arranca el kernel parcheado
 # Dentro de la VM: python3 copy_fail_exp.py  → debe fallar
 ```
